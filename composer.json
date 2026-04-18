@@ -1,7 +1,7 @@
 {
     "name": "skysports/php-oop-unit-testing-tech-test",
     "require": {
-      "phpunit/phpunit": "^7"
+      "phpunit/phpunit": "^12"
     },
     "autoload": {
         "psr-4": {
